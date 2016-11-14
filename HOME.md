@@ -12,6 +12,16 @@
 
   return 返回一个Client对象
 
+
+* get_userinfo(self)
+
+  return 返回一个dict对象,keys如下：
+
+     * isvip：当前用户是否是vip,bool类型
+     * fcoin：当前用户F币剩余数量,int类型
+     * email：当前用户email,string类型
+     * avatar：当前用户头像url,string类型
+
 * get_data(self,query_str,[page,fields])
 
   query_str：fofa查询语句，详情见[fofa官网](https://fofa.so/)，str类型，**必选参数**。
