@@ -36,7 +36,7 @@
      * error：异常信息,string类型,如果没有则为null
      * query：查询语句,string类型
      * page：当前页码,integer类型
-     * size：当前页数据总量,最高为1000,integer类型
+     * size：当前页数据总量,最高为10000,integer类型
      * **results**：得到的数据,array类型
 
 * get_json_data(self,query_str,[page,fields])
