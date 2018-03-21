@@ -26,7 +26,7 @@
 
   query_str：fofa查询语句，详情见[fofa官网](https://fofa.so/)，str类型，**必选参数**。
 
-  page：翻页数，默认为第一页，每页显示1000条纪录，int类型，可选参数。
+  page：翻页数，默认为第一页，每页显示size参数条纪录，int类型，可选参数。
 
   fields：字段列表，默认为host，用逗号分隔多个参数，如(fields="ip,title")，可选的列表有：host title ip domain port country city，str类型，可选参数。
 
